@@ -264,25 +264,6 @@ An AI-generated image of a dog playing in a green park.
 <img width="544" height="298" alt="image" src="https://github.com/user-attachments/assets/313b173e-2f9f-4f20-b0b3-2a161b8b2623" />
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <img width="512" height="512" alt="image (3)" src="https://github.com/user-attachments/assets/767f10ec-1b26-41fd-9c48-dc6c56984811" />
 
 
